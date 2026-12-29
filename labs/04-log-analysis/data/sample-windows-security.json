@@ -1,0 +1,74 @@
+[
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-15T09:00:11Z",
+    "TargetUserName": "labadmin",
+    "IpAddress": "192.168.56.1",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 2
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T10:30:01Z",
+    "TargetUserName": "Administrator",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T10:30:04Z",
+    "TargetUserName": "Administrator",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T10:30:07Z",
+    "TargetUserName": "Administrator",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T10:30:10Z",
+    "TargetUserName": "labuser",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T10:30:13Z",
+    "TargetUserName": "labuser",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4740,
+    "TimeCreated": "2026-12-15T10:30:14Z",
+    "TargetUserName": "labuser",
+    "IpAddress": "192.168.56.40",
+    "Computer": "WIN-DC",
+    "LogonType": 0
+  },
+  {
+    "EventID": 4625,
+    "TimeCreated": "2026-12-15T12:02:00Z",
+    "TargetUserName": "labadmin",
+    "IpAddress": "192.168.56.20",
+    "Computer": "WIN-DC",
+    "LogonType": 3
+  },
+  {
+    "EventID": 4624,
+    "TimeCreated": "2026-12-15T16:45:22Z",
+    "TargetUserName": "labadmin",
+    "IpAddress": "192.168.56.1",
+    "Computer": "WIN-CLIENT",
+    "LogonType": 2
+  }
+]

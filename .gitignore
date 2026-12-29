@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Lab evidence and local notes (keep templates in git; add your own files locally)
+labs/**/evidence/*
+!labs/**/evidence/.gitkeep
+*.iso
+*.vdi
+*.vmdk
+*.vbox
+*.ova
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
